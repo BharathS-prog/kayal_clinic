@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, Cambria, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-alabaster: #F7F5F0;
+  --color-forest-teal: #0B3B36;
+  --color-forest-teal-deep: #072B27;
+  --color-champagne: #C8A97E;
+  --color-champagne-gold: #D4AF37;
+  --color-champagne-muted: #9E8156;
+  --color-charcoal: #1A1A1A;
+  --color-stone: #595650;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #1A1A1A;
+    background-color: #F7F5F0;
+  }
+
+  h1, h2, .font-editorial {
+    font-family: var(--font-serif);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes champagne-shimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.shimmer-gold-frame {
+  background-image: linear-gradient(
+    125deg,
+    #C8A97E 0%,
+    #FFF4D2 24%,
+    #0F766E 50%,
+    #D4AF37 74%,
+    #C8A97E 100%
+  );
+  background-size: 280% 280%;
+  animation: champagne-shimmer 5.5s ease-in-out infinite;
+  box-shadow: 0 0 25px rgba(200, 169, 126, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+  .shimmer-gold-frame {
+    animation: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Kayal Skin, Hair and Laser Clinic",
+  "description": "Advanced clinical dermatology, US-FDA approved laser hair reduction, PRP hair regrowth, and aesthetic skin treatments in Sampath Nagar, Erode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
